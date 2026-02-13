@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MINI PROJECT RARA</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <div class="logo" id="logo">
+          <img src="images/logo.jpg" alt="Logo" />
+        </div>
+      </div>
+
+      <nav>
+        <ul class="nav-menu">
+          <li>
+            <a href="#home" class="nav-link active" data-section="home">Home</a>
+          </li>
+          <li>
+            <a href="#profile" class="nav-link" data-section="profile"
+              >Profile</a
+            >
+          </li>
+          <li>
+            <a href="#portfolio" class="nav-link" data-section="portfolio"
+              >Portfolio</a
+            >
+          </li>
+          <li>
+            <a href="#message" class="nav-link" data-section="message"
+              >Message Us</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="section active">
+        <div class="container">
+          <div class="welcome-container">
+            <h1 id="welcomeMessage" class="welcome-text"></h1>
+            <p class="welcome-subtitle">WEBSITE MINI PROJECT</p>
+          </div>
+
+          <div class="home-content">
+            <div class="home-text animate-slide-left">
+              <h2>CODING CAMP BATCH 09-02-2026</h2>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="profile" class="section">
+        <div class="container">
+          <h2 class="section-title animate-fade-in">Profile</h2>
+          <div class="profile-content">
+            <div class="profile-card animate-fade-up">
+              <div class="profile-icon">🚀</div>
+              <h3>Mission</h3>
+              <p>
+                Belajar Coding Sampe Keterima Oleh Perusahaan Impian.
+              </p>
+            </div>
+          </div>
+      </section>
+
+      <!-- Portfolio -->
+      <section id="portfolio" class="section">
+        <div class="container">
+          <h2 class="section-title animate-fade-in">Our Portfolio</h2>
+          <div class="portfolio-grid">
+            <div class="portfolio-item animate-zoom-in">
+              <img
+                src="images/debian.png"
+                alt="Debian"
+                class="portfolio-img"
+              />
+              <h3>Debian</h3>
+              <p>Mengusai dasar dasar debian server</p>
+            </div>
+
+            <div class="portfolio-item animate-zoom-in">
+              <img
+                src="images/cisco.png"
+                alt="Cisco"
+                class="portfolio-img"
+              />
+              <h3>Cisco Paket Tracer</h3>
+              <p>Menguasai Dasar dasar jaringan</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Message -->
+      <section id="message" class="section">
+        <div class="container">
+          <h2 class="section-title animate-fade-in">Message Us</h2>
+          <div class="message-container">
+            <div class="message-form animate-slide-left">
+              <form id="contactForm">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="subject">Subject</label>
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Enter subject"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Your Message</label>
+                  <textarea
+                    id="messageInput"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+              </form>
+            </div>
+
+            <div class="message-table animate-slide-right">
+              <h3>Submitted Messages</h3>
+              <div class="table-container">
+                <table id="messageTable">
+                  <thead>
+                    <tr>
+                      <th>Name</th>
+                      <th>Email</th>
+                      <th>Subject</th>
+                      <th>Message</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tableBody">
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>&copy; Rara Putri Heryanti MINI PROJECT</p>
+        <div class="footer-links">
+      </div>
+    </footer>
+
+    <script src="/js/script.js"></script>
+  </body>
+</html>
